@@ -1,1 +1,339 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>STITCHORA | Tailoring, Reimagined</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#f8f4ee;color:#29231f;font-family:'DM Sans',sans-serif}.nav{padding:25px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e9dfd5}.brand{font:700 25px 'Playfair Display';letter-spacing:2px}.brand span,em{color:#783e4a}.nav a,.btn{color:inherit;text-decoration:none}.btn{display:inline-block;background:#783e4a;color:white;padding:14px 22px;font-size:12px}.hero{padding:75px 9%;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}.eyebrow{font-size:10px;letter-spacing:2px;color:#783e4a;font-weight:bold}.hero h1{font:500 clamp(48px,6vw,78px)/1.08 'Playfair Display';margin:20px 0}.hero p{color:#766b62;line-height:1.8}.hero img{width:100%;height:460px;object-fit:cover}.section{padding:75px 9%;background:#eee6dc;text-align:center}.section h2{font:42px 'Playfair Display'}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:left;margin-top:40px}.grid article{background:#fffdfa;padding:28px}.grid h3{font:22px 'Playfair Display'}.grid p{font-size:13px;line-height:1.7;color:#766b62}.cta{text-align:center;background:#51343a;color:white;padding:75px 20px}.cta h2{font:42px 'Playfair Display'}.cta .btn{background:#f6eae4;color:#51343a}footer{text-align:center;padding:30px;color:#766b62;font-size:12px}@media(max-width:700px){.hero{grid-template-columns:1fr;padding:45px 7%}.hero img{height:300px}.grid{grid-template-columns:1fr}.nav{padding:20px}.section h2,.cta h2{font-size:34px}}</style></head><body><nav class="nav"><div class="brand">STITCHORA<span>.</span></div><a class="btn" href="https://github.com/agraharampoojitha309-prog/STITCHORA">View project ↗</a></nav><section class="hero"><div><div class="eyebrow">THE ART OF PERSONAL STYLE</div><h1>Every stitch tells <em>your story.</em></h1><p>Discover thoughtful tailoring, personal measurements and effortless order tracking — all in one place.</p><a class="btn" href="https://github.com/agraharampoojitha309-prog/STITCHORA">Explore STITCHORA ↗</a></div><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=1200" alt="Tailoring and fabric"></section><section class="section"><div class="eyebrow">A BETTER WAY TO GET DRESSED</div><h2>Tailoring that feels personal.</h2><div class="grid"><article><h3>Customer workspace</h3><p>Registration, measurement profile, appointment requests and order tracking.</p></article><article><h3>Tailor workspace</h3><p>View assigned work, accept orders and update stitching progress.</p></article><article><h3>Admin workspace</h3><p>Manage accounts, bookings, tailor assignments and delivery status.</p></article></div></section><section class="cta"><div class="eyebrow">YOUR STYLE, YOUR WAY</div><h2>Let's make something beautiful.</h2><p>The complete Flask application is included in the project ZIP.</p><a class="btn" href="https://github.com/agraharampoojitha309-prog/STITCHORA">Open GitHub repository ↗</a></section><footer>© 2026 STITCHORA · Tailoring appointment & order management</footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STITCHORA | Tailoring, Reimagined</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f8f4ee;
+            color: #29231f;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .nav {
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e9dfd5;
+        }
+
+        .brand {
+            font: 700 25px 'Playfair Display';
+            letter-spacing: 2px;
+        }
+
+        .brand span,
+        em {
+            color: #783e4a;
+        }
+
+        .nav a,
+        .btn {
+            text-decoration: none;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #783e4a;
+            color: white;
+            padding: 14px 22px;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+
+        .btn:hover {
+            background: #51343a;
+        }
+
+        .hero {
+            padding: 75px 9%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6%;
+            align-items: center;
+        }
+
+        .eyebrow {
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #783e4a;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font: 500 clamp(48px, 6vw, 78px)/1.08 'Playfair Display';
+            margin: 20px 0;
+        }
+
+        .hero p {
+            color: #766b62;
+            line-height: 1.8;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 460px;
+            object-fit: cover;
+            border-radius: 3px;
+        }
+
+        .section {
+            padding: 75px 9%;
+            background: #eee6dc;
+            text-align: center;
+        }
+
+        .section h2 {
+            font: 42px 'Playfair Display';
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            text-align: left;
+            margin-top: 40px;
+        }
+
+        .grid article {
+            background: #fffdfa;
+            padding: 20px;
+        }
+
+        .grid img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .grid h3 {
+            font: 22px 'Playfair Display';
+        }
+
+        .grid p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #766b62;
+        }
+
+        .cta {
+            text-align: center;
+            background: #51343a;
+            color: white;
+            padding: 75px 20px;
+        }
+
+        .cta h2 {
+            font: 42px 'Playfair Display';
+        }
+
+        .cta .btn {
+            background: #f6eae4;
+            color: #51343a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #766b62;
+            font-size: 12px;
+        }
+
+        @media(max-width: 700px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 45px 7%;
+            }
+
+            .hero img {
+                height: 300px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav {
+                padding: 20px;
+            }
+
+            .section h2,
+            .cta h2 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+        <div class="brand">STITCHORA<span>.</span></div>
+
+        <a class="btn" href="https://github.com/agraharampoojitha309-prog/STITCHORA">
+            View project ↗
+        </a>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div>
+            <div class="eyebrow">THE ART OF PERSONAL STYLE</div>
+
+            <h1>
+                Every stitch tells
+                <em>your story.</em>
+            </h1>
+
+            <p>
+                Discover thoughtful tailoring, personal measurements
+                and effortless order tracking — all in one place.
+            </p>
+
+            <a class="btn" href="#designs">
+                Explore STITCHORA ↗
+            </a>
+        </div>
+
+        <img
+            src="./static/images/hero.jpg"
+            alt="Elegant tailoring and fashion"
+        >
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="section">
+
+        <div class="eyebrow">A BETTER WAY TO GET DRESSED</div>
+
+        <h2>Tailoring that feels personal.</h2>
+
+        <div class="grid">
+
+            <article>
+                <h3>Customer workspace</h3>
+
+                <p>
+                    Registration, measurement profile,
+                    appointment requests and order tracking.
+                </p>
+            </article>
+
+            <article>
+                <h3>Tailor workspace</h3>
+
+                <p>
+                    View assigned work, accept orders
+                    and update stitching progress.
+                </p>
+            </article>
+
+            <article>
+                <h3>Admin workspace</h3>
+
+                <p>
+                    Manage accounts, bookings,
+                    tailor assignments and delivery status.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESIGN GALLERY -->
+    <section class="section" id="designs">
+
+        <div class="eyebrow">THE DESIGN EDIT</div>
+
+        <h2>Find your next favourite.</h2>
+
+        <div class="grid">
+
+            <article>
+                <img
+                    src="./static/images/boat-neck.jpg"
+                    alt="Classic boat neck blouse"
+                >
+
+                <h3>Classic Boat Neck</h3>
+
+                <p>Elegant and timeless blouse design.</p>
+            </article>
+
+            <article>
+                <img
+                    src="./static/images/festive-embroidery.jpg"
+                    alt="Festive embroidered blouse"
+                >
+
+                <h3>Festive Embroidery</h3>
+
+                <p>Beautiful traditional embroidery style.</p>
+            </article>
+
+            <article>
+                <img
+                    src="./static/images/traditional-blouse.jpg"
+                    alt="Traditional blouse design"
+                >
+
+                <h3>Traditional Blouse</h3>
+
+                <p>Classic style for special occasions.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+
+        <div class="eyebrow">YOUR STYLE, YOUR WAY</div>
+
+        <h2>Let's make something beautiful.</h2>
+
+        <p>
+            Discover personal tailoring and thoughtful designs.
+        </p>
+
+        <a class="btn"
+           href="https://github.com/agraharampoojitha309-prog/STITCHORA">
+            Open GitHub repository ↗
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 STITCHORA · Tailoring appointment & order management
+    </footer>
+
+</body>
+</html>
